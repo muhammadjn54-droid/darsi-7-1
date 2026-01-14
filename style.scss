@@ -1,0 +1,181 @@
+$colors:(
+    surx: #ff0000,
+    sabz: #00ff26,
+    kabut: #0800ff,
+    zard: #d9ff00,
+    kabutcha: #00d5ff,
+    rozvi: #ff00bf,
+    siyoh: #000000,
+    safed: white,
+    lgrey: lightgrey,
+    aran: #FB8500
+);
+
+@each $key, $value in $colors{
+    .text-#{$key}{
+        color: $value;
+    }
+}
+
+
+
+
+@for $i from 1 through 100{
+    .w-#{$i}{
+        width: $i * 10px;
+    }
+
+    .h-#{$i}{
+        height: $i * 10px;
+    }
+
+    .p-#{$i}{
+        padding: $i * 10px;
+    }
+    .left-#{$i}{
+        margin-left: $i * 10px;
+    }
+    .top-#{$i}{
+       margin-top: $i * 10px;
+    }
+    .gap-#{$i}{
+      gap: $i * 10px;
+    }
+    .bor-#{$i}{
+      border-radius: $i * 10px;
+    }
+    .size-#{$i}{
+      font-size: $i * 10px;
+    }
+    .pleft-#{$i}{
+      padding-left: $i * 10px;
+    }
+    .ptop-#{$i}{
+      padding-top: $i * 10px;
+    }
+    .wedov-#{$i}{
+      box-shadow: $i * 10px;
+    }
+    
+
+}
+
+
+$displays:flex,grid,block;
+$justifies:content,row,column,space-between,space-around;
+$alime:center,align-items;
+@each $display in $displays {
+    .#{$display}{
+
+        display:$display;
+    }
+    }
+
+
+@each $justify in $justifies {
+    .#{$justify}{
+
+        justify-content:$justify;
+    }
+    }
+@each $alim in $alime {
+    .#{$alim}{
+
+        align-items:$alim;
+    }
+    }
+
+
+    @mixin btn-style($bg){
+    background-color: $bg;
+    padding: 10px;
+}
+.r{
+    @include btn-style(#F28B64)
+}
+
+.t{
+    @include btn-style(#FFFFFF)
+}
+.y{
+    @include btn-style(#F28B64)
+}
+
+
+
+.main1{
+    background-image: url(./02.png);
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    margin: 30px;
+
+    .r ,.t{
+        border: none;
+        border-radius: 8px;
+    }
+
+    .box2{
+        text-align: center;
+        padding-top: 100px;
+
+        img{
+            margin-top: 250px;
+        }
+    }
+}
+
+.main2{
+
+
+
+    .box4{
+        text-align: center;
+    }
+}
+.main3{
+    background-image: url(./10.png);
+       width: 100%;
+       height: 100vh;
+       background-repeat: no-repeat;
+       margin: 30px;
+       .box2{
+        text-align: center;
+        padding-top: 100px;
+       }
+
+
+       .y{
+        border: none;
+       }
+
+       
+}
+
+.box10{
+    margin: 30px auto;
+    width: 80%;
+}
+
+
+.main6{
+    background-image: url(./14.png);
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    margin: 20px;
+}
+
+.box12{
+    width: 90%;
+}
+
+
+
+.box14{
+    border: 1px solid black;
+    width: 20%;
+    text-align: center;
+    padding: 20px;
+    background-color: white;   
+}
